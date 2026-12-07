@@ -105,7 +105,7 @@ export default function Navbar({
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const navLinks = [
+  const navLinks: Array<{ label: string; href: string; isExternal?: boolean }> = [
     { label: 'Home', href: isHero ? '#' : '/' },
     { label: 'Products', href: isHero ? '#' : '/' },
     { label: 'Bulk Orders', href: isHero ? '#' : '/' },
